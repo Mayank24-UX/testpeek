@@ -5704,7 +5704,7 @@ live() {
       { n: '3 SPI flags', it: [['th_polyp', '5:30:50', 'Back', 'Ileocecal valve', IC, 'SPI 88%'], ['th_erythema', '5:55:50', 'Front', 'Colon', CO, 'SPI 72%'], ['th_m2', '3:16:50', 'Front', 'Stomach', ST, 'SPI 54%']] }];
     const lineSpan = (sp, col, txt) => { if (!sp) return; const i = sp.querySelector('i'); sp.textContent = ''; if (i) { i.style.background = col; sp.appendChild(i); } sp.appendChild(document.createTextNode(txt)); };
     const make = (k, [th, tm, side, reg, col, lab]) => {
-      const el = tpl[k].cloneNode(true); const t = el.querySelector('.xth'); if (t) t.style.background = 'url(' + (th.indexOf('/') >= 0 ? th : 'assets/' + th + '.jpg') + ') center/cover no-repeat';
+      const el = tpl[k].cloneNode(true); const t = el.querySelector('.xth'); if (t) t.style.background = 'url(' + (th.indexOf('/') >= 0 ? th : ({th_angio:'assets/th_angio.jpg',th_blood:'assets/th_blood.jpg',th_erosion:'assets/th_erosion.jpg',th_erythema:'assets/th_erythema.jpg',th_m1:'assets/th_m1.jpg',th_m2:'assets/th_m2.jpg',th_m3:'assets/th_m3.jpg',th_m4:'assets/th_m4.jpg',th_m5:'assets/th_m5.jpg',th_m6:'assets/th_m6.jpg',th_m7:'assets/th_m7.jpg',th_polyp:'assets/th_polyp.jpg'})[th] || ('assets/' + th + '.jpg')) + ') center/cover no-repeat';
       if (k === 'c') { const b = el.querySelector('.xtx b'); if (b) b.textContent = tm + ' · ' + side; lineSpan(el.querySelector('.xtx span'), col, lab + ' · ' + reg); }
       if (k === 'f') { const em = el.querySelector('.xth em'); if (em) em.textContent = side; const b = el.querySelector('.xtx b'); if (b) b.textContent = tm; lineSpan(el.querySelector('.xtx span'), col, reg + ' · ' + lab); }
       if (k === 'g') { const sm = el.querySelector('small'); if (sm) sm.textContent = tm; }
