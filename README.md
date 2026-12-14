@@ -54,6 +54,8 @@ Then open `http://localhost:8000` in your browser. To see the phone app on a com
 |---|---|
 | `index.html` + `assets/` | The phone prototype, exactly the Round 20 design: Patients, Community, Insights, menu, notifications, a case (rail and wheel, panels, command bar, pencil, hold to pin or comment) and the report. |
 | `desktop.html` + `support.js` | The desktop prototype. `support.js` is the runtime it needs. |
+| `signin.html` | The new sign-in page (Sign in A). Opens in light mode; the moon button at the bottom right switches to dark. Build production's sign-in from this. |
+| `signin-phone.html` | The same sign-in on a phone: just the form, centred. Opens in light mode. |
 | `sizes.html` | An earlier responsive sketch for checking text sizes; not the final design. |
 | `manifest.webmanifest`, `icons/` | What makes "Add to Home Screen" open full screen with the right icon. |
 | `sw.js` | Keeps it working offline and picks up your changes. |
